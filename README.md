@@ -10,6 +10,11 @@ Can a generated news brief save an editor time? We checked whether models kept t
 
 Team Neural Nexus trained recurrent models on [CNN/DailyMail](https://www.kaggle.com/datasets/gowrishankarp/newspaper-text-summarization-cnn-dailymail) articles and human-written highlights. We wanted to know whether an editor could use the generated text as a reliable first draft.
 
+## Assignment 2
+[Submission ZIP](Team_Neural_Nexus_Assignment_2.zip) · [Editable Word report](News_Summarization_Assignment_2.docx) · [PDF report](News_Summarization_Assignment_2.pdf)
+
+The updated report supersedes the earlier business report for model scores. It uses the saved three-model test table. The ZIP includes the PDF and focused Python and Colab versions of the experiments.
+
 ## Run the updated Assignment 1 project
 
 [Executed Colab notebook](News_Summarization.ipynb) · [Python export](News_Summarization.py)
@@ -33,15 +38,15 @@ In the notebook’s final table, the shorter input led by 0.35 percentage points
 | Stage | What we tested | Evidence |
 | --- | --- | --- |
 | Assignment 1 | RNN and LSTM baselines, revised tokenization and an attention experiment | [Original project presentation](News_Summarization_Baseline.pptx) |
-| Assignment 2 | A larger vocabulary, longer inputs, dropout and a comparison of RNN, GRU and LSTM | [Business report](News_Summarization_from_Scratch.pdf) |
+| Assignment 2 | A larger vocabulary, longer inputs, dropout and a comparison of RNN, GRU and LSTM | [Business report](News_Summarization_Assignment_2.pdf) |
 
-The two rounds used 1,000 training, 50 validation and 50 test examples for the comparison. The later report describes a separate 2,000-example training split prepared for further work.
+The two rounds used 1,000 training, 50 validation and 50 test examples for the comparison. The updated notebook also records a separate input-length test with 2,000 training examples.
 
 ## What changed
 
 The initial 4,000-word vocabulary left 24.85% of reference words unknown. In the first project's revised run, that share fell to 12.67%. Repetition remained a problem.
 
-In the second comparison, LSTM had the lowest validation loss (5.879), GRU the lowest test loss (6.065), and RNN the highest known-word accuracy (10.193%). These measures describe different aspects of prediction. The three examples still missed the main events, so editors should check the original articles.
+In the second comparison, LSTM had the lowest validation loss (5.879), LSTM the lowest test loss (6.065 versus 6.121 for GRU), and RNN the highest known-word accuracy (10.193%). These measures describe different aspects of prediction. The three examples still missed the main events, so editors should check the original articles.
 
 ## Project files
 
