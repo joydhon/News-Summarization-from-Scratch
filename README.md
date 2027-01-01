@@ -1,5 +1,11 @@
 # News Summarization from Scratch
 
+<img align="right" width="235" src="News_Summarization.png" alt="News Summarization from Scratch cover">
+
+**Team Neural Nexus · BUET BK-IAC · Batch 33**
+
+Can a generated news brief save an editor time? We checked whether models kept the people, events and numbers that readers need.
+
 Team Neural Nexus trained recurrent models on [CNN/DailyMail](https://www.kaggle.com/datasets/gowrishankarp/newspaper-text-summarization-cnn-dailymail) articles and human-written highlights. We wanted to know whether an editor could use the generated text as a reliable first draft.
 
 ## Run the updated Assignment 1 project
