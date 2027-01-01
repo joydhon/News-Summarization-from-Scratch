@@ -4,6 +4,8 @@
 
 **Team Neural Nexus · BUET BK-IAC · Batch 33**
 
+[Combined presentation (PDF)](https://github.com/joydhon/ForecastGPT/blob/main/Team_Neural_Nexus_Projects.pdf) · [Assignment 1 report (PDF)](News_Summarization_Assignment_1.pdf)
+
 Can a generated news brief save an editor time? We checked whether models kept the people, events and numbers that readers need.
 
 Team Neural Nexus trained recurrent models on [CNN/DailyMail](https://www.kaggle.com/datasets/gowrishankarp/newspaper-text-summarization-cnn-dailymail) articles and human-written highlights. We wanted to know whether an editor could use the generated text as a reliable first draft.
